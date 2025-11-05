@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mcp-test-server": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/mcpProject/build/index.js"
+      ]
+    }
+  }
+}
